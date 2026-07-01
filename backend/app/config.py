@@ -27,7 +27,7 @@ class Settings(BaseSettings):
 
     # --- Telemetry / FastF1 ---
     fastf1_cache: str = "/tmp/fastf1-cache"
-    use_fastf1: bool = False         # False => synthetic generator (no network needed)
+    use_fastf1: bool = True         # False => synthetic generator (no network needed)
     default_speed: float = 1.0       # replay speed multiplier
 
     @property
