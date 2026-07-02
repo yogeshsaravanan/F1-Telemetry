@@ -1,10 +1,4 @@
-"""Telemetry sources.
 
-`SyntheticSource` generates a believable lap with no network dependency, so the
-whole stack runs out of the box. `FastF1Source` loads real Formula 1 telemetry
-from the open-source FastF1 package when `USE_FASTF1=true` and network access to
-the F1 timing API is available.
-"""
 from __future__ import annotations
 
 import math
